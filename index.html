@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <style>
+    html,body{
+      width: 100vw;
+      height: 100vh;
+    }
+    #main{
+      width: 100%;
+      height: 100%;
+      position: relative;
+      
+      
+    }
+    #catchme{
+      width: 80px;
+      height: 80px;
+      background-color: black;
+      top: 0;
+      left: 0;
+      transform: translate(-50%,-50%);
+      color:white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <div id="main">
+    <div id="catchme">
+      catch me
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
